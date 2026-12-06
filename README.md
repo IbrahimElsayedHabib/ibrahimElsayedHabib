@@ -1,73 +1,64 @@
-# Hi there, I'm Ibrahim Elsayed Habib 👋
+# 👋 Hi, I'm Ibrahim Elsayed Habib
 
-### IT Graduate | IT Support | Networking Enthusiast
+<div align="center">
 
-I'm an Information Technology graduate passionate about IT Infrastructure, Networking, and Technology.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=202020&height=180&section=header&text=HI,%20I'M%20IBRAHIM&fontSize=35&fontColor=ffffff&animation=fadeIn&desc=IT%20GRADUATE%20%7C%20NETWORKING%20%7C%20TECHNOLOGY&descAlignY=75&descSize=15" width="100%" />
 
-I'm currently focusing on developing my skills in IT Support, Network Administration, and Troubleshooting while continuously exploring new technologies.
+<br/>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/IbrahimElsayedHabib">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Information Technology Graduate.
-- 🌐 Interested in Networking, Network Administration & IT Infrastructure.
-- 💻 Experienced with Windows installation, troubleshooting, and software configuration.
-- 🔧 Familiar with TCP/IP, Subnetting, Routing, and Switching.
-- 🐧 Exploring Linux and virtualization.
-- 📊 Have experience with Python, SQL, and Power BI.
-- 🤖 Interested in IoT and Machine Learning.
-- 📚 Currently improving my practical networking skills using Cisco Packet Tracer and GNS3.
+I'm an Information Technology graduate interested in IT Infrastructure, Networking, and Technical Support.
 
----
+- 🎓 IT Graduate
+- 🌐 Networking & IT Support Enthusiast
+- 💻 Windows Troubleshooting
+- 🔧 TCP/IP, Routing, Switching & Subnetting
+- 🐧 Learning Linux & Network Administration
+- 🤖 Interested in IoT and Machine Learning
 
 ### 🛠️ Technical Skills
 
-**Networking & IT Support**
-- TCP/IP
-- Subnetting
-- Routing & Switching
-- Cisco Packet Tracer
-- GNS3
-- Windows Troubleshooting
-- Hardware & Software Installation
+<div align="center">
 
-**Programming & Data**
-- Python
-- SQL
-- Power BI
-- Pandas
-- Scikit-learn
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,python,mysql,git,github,vscode" />
 
-**Tools & Technologies**
-- Git & GitHub
-- Linux (Ubuntu)
-- VMware
-- Visual Studio Code
+</div>
 
----
+### 📌 Featured Projects
 
-### 📂 Featured Projects
+- **Smart Lab Using IoT** – ESP32, RFID, Camera Verification.
+- **Power BI Projects** – Interactive Data Dashboards.
+- **Machine Learning** – Classification & Prediction Projects.
 
-- **Smart Lab Using IoT:** An IoT-based smart laboratory management system using ESP32, RFID, and camera verification.
-- **Power BI Dashboards:** Interactive dashboards for data visualization and business insights.
-- **Machine Learning Projects:** Practical classification and prediction projects using Python and Scikit-learn.
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=IbrahimElsayedHabib&show_icons=true&theme=dark&hide_border=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IbrahimElsayedHabib&layout=compact&theme=dark&hide_border=true" width="48%"/>
+
+</div>
 
 ---
 
-### 📊 GitHub Stats
+<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IbrahimElsayedHabib&show_icons=true&theme=tokyonight)
+**Thanks for visiting my profile! 👋**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IbrahimElsayedHabib&layout=compact&theme=tokyonight)
-
----
-
-### 🤝 Connect With Me
-
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- Email: YOUR_EMAIL
-
----
-
-⭐ Thanks for visiting my profile!
+</div>
