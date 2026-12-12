@@ -1,4 +1,4 @@
-# 👋 Hi, I'm **Ibrahim El-Sayed Shaaban*
+# 👋 Hi, I'm *Ibrahim El-Sayed Shaaban*
 
 <div align="center">
 
